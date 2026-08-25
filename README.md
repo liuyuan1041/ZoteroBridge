@@ -4,7 +4,7 @@
 
 - ✅ 本机直连：MCP 服务直接读本地 `zotero.sqlite`，搜索毫秒级返回
 - ✅ 跨机器访问：SSH 反向隧道，远端 AI 也能读本地文献库
-- ✅ 无需 Zotero 桌面版、无需云同步、无需 API key
+- ✅ 远程AI无需 Zotero 桌面版、无需云同步、无需 API key
 
 ## 架构
 
